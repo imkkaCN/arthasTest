@@ -1,0 +1,14 @@
+# Maven 构建产物
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# 日志与系统文件
+*.log
+.DS_Store
